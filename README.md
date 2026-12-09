@@ -78,7 +78,6 @@ Web-based e-commerce platform with authentication, cart and order placement.
 
 | Certification | Issuer | Date |
 |---|---|---|
-| Google Cloud Arcade Facilitator | Google Cloud | Jul 2026 |
 | Google Analytics Certification | Google | Oct 2026 |
 | Data Engineer Certification Program | Analyx Academy | Mar 2026 |
 | IBM Data Science | IBM | Sep 2025 |
