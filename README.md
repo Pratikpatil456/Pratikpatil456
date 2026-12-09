@@ -24,8 +24,8 @@ I'm a data engineer and analyst in the making, currently pursuing an MCA at DY P
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&text=Experience&fontSize=20&fontColor=ffffff&fontAlignY=60" width="100%" alt="Experience"/>
 
-- 💼 **Data Engineer Internship in Mumbai**, Yuva Intern. 18 Oct 2026 - 13 Dec 2026, in progress.
-- 💼 **Data Analytics Intern**, Nexvia Technologies. Oct 2026 - Present.
+- 💼 **Data Engineer Internship in Mumbai**, Yuva Intern. Oct 2026 - Dec 2026
+- 💼 **Data Analytics Intern**, Nexvia Technologies. Oct 2026 - Nov 2026.
 - 💼 **Data Science & Machine Learning Intern**, YBI Foundation. Sep 2023 - Nov 2023.
 
 ---
