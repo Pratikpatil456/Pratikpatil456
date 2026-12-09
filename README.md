@@ -16,7 +16,7 @@
 
 I'm a data engineer and analyst in the making, currently pursuing my MCA at DY Patil Vidyapeeth, Pune. My interest in data didn't start with a grand plan — it started with a simple frustration: seeing numbers that didn't add up and wanting to know why. That curiosity is what pulled me toward data engineering and analytics, and it's stuck with me since.
 
-What I enjoy most is owning the pipeline end to end. I like designing a warehouse that scales instead of one that just works today. I like writing transformations that hold up under scrutiny, and testing them so nothing quietly breaks downstream.
+What I enjoy most is owning the pipeline end to end. I like designing a warehouse that scales instead of one that just works today. I like writing transformations that hold up under scrutiny, and testing them so nothing quietly breaks downstream. And I like the last mile just as much — building the dashboards that turn all that behind-the-scenes work into something a person can actually look at and make a decision from
 ---
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&text=Experience&fontSize=20&fontColor=ffffff&fontAlignY=60" width="100%" alt="Experience"/>
