@@ -3,21 +3,9 @@
   <img src="https://github.com/Pratikpatil456/Pratikpatil456/raw/main/Banner.jpg" alt="Pratik Patil 3D Data Engineering Banner" width="100%" style="border-radius: 10px;" />
 </div>
 
-<br>
-
-<!-- 2. QUICK BIO & CONTACT -->
-<div align="center">
-  <h3>Data Engineer | Data Analyst</h3>
-  <p>Building end-to-end data pipelines and scalable warehouses.</p>
-  
-  <a href="mailto:pratikdpdpatil3009@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/pratik-patil-7aa8b1209/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</div>
-
 <br><br>
 
-<!-- 3. TECH STACK -->
-<h2 align="center">🛠️ Tech Stack</h2>
+<!-- 2. 3D TECH STACK -->
 <div align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=py,mysql,postgres,aws,gcp,git,github,docker,vscode&theme=dark" />
@@ -26,9 +14,13 @@
 
 <br><br>
 
-<!-- 4. EXPERIENCE (Centered) -->
+<!-- 3. 3D EXPERIENCE SECTION -->
 <h2 align="center">💼 Experience</h2>
-
+<div align="center">
+  <!-- PASTE YOUR EXPERIENCE IMAGE LINK BELOW -->
+  <img src="PASTE_YOUR_EXPERIENCE_IMAGE_LINK" alt="3D Experience Graphic" width="100%" style="border-radius: 10px;" />
+</div>
+<br>
 <div align="center">
   <p><b>Data Engineer Intern</b> | Yuva Intern <i>(Oct 2023 - Dec 2023)</i><br>
   Building incremental data pipelines and monitoring ETL workflows.<br>
@@ -41,8 +33,13 @@
 
 <br><br>
 
-<!-- 5. FEATURED PROJECTS (Centered Cards) -->
+<!-- 4. 3D PROJECTS SECTION -->
 <h2 align="center">🚀 Featured Projects</h2>
+<div align="center">
+  <!-- PASTE YOUR PROJECTS IMAGE LINK BELOW -->
+  <img src="PASTE_YOUR_PROJECTS_IMAGE_LINK" alt="3D Projects Graphic" width="100%" style="border-radius: 10px;" />
+</div>
+<br>
 
 <!-- Project 1 -->
 <div align="center">
@@ -96,7 +93,7 @@
 
 <br><br>
 
-<!-- 6. CERTIFICATIONS (Centered) -->
+<!-- 5. CERTIFICATIONS -->
 <h2 align="center">🏆 Certifications</h2>
 <div align="center">
   <p>🏅 <b>Google Analytics Certification</b> - Google <i>(Oct 2026)</i></p>
