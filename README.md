@@ -1,10 +1,10 @@
+<!-- OLD HEADER BANNER -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4B0082,100:00CED1&height=150&section=header&text=Pratik%20Patil&fontSize=45&fontAlignY=45&animation=fadeIn&fontColor=ffffff" width="100%" />
   <p><b>Data Engineer | Data Analyst</b></p>
   
   <a href="mailto:pratikdpdpatil3009@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  
   <a href="https://www.linkedin.com/in/pratik-patil-7aa8b1209/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  
   <a href="https://public.tableau.com/app/profile/pratik.patil3536"><img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"></a>
 </div>
 
