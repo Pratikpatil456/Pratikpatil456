@@ -1,7 +1,7 @@
 <!-- 1. THE 3D HERO BANNER -->
 <div align="center">
   <!-- STEP 1: PASTE YOUR BANNER.JPG LINK BELOW -->
-  <img src="PASTE_YOUR_BANNER_LINK_HERE" alt="Pratik Patil 3D Data Engineering Banner" width="100%" style="border-radius: 10px;" />
+  <img src="https://github.com/Pratikpatil456/Pratikpatil456/blob/main/Banner.jpg?raw=true" alt="Pratik Patil 3D Data Engineering Banner" width="100%" style="border-radius: 10px;" />
 </div>
 
 <br>
