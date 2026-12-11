@@ -57,12 +57,11 @@ dbt models on BigQuery for customers, orders, RFM segments and campaign spend (1
 
 [![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pratikpatil456/DA-02-Customer-360-attribution) [![Tableau Public](https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/pratik.patil3536)
 
-### 🔁 Data Pipeline Architecture: End-to-End ETL
-Zomato-style pipeline with Python, Apache Airflow, Azure Data Factory, Databricks (PySpark) and Power BI, built on a star-schema design.
+### Featured Projects
 
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+*   **[hotel-batch-pipeline](https://github.com/Pratikpatil456/hotel-batch-pipeline)** 
+    *An incremental, monitored ETL pipeline for a hotel booking data warehouse using Python, SQL, and Airflow.*
+    *   **Tech:** Python | SQL | Airflow
 
 ### 🛍️ Shopsphere
 Web-based e-commerce platform with authentication, cart and order placement.
