@@ -1,97 +1,121 @@
+<!-- HERO BANNER -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Pratik%20Patil&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%20Data%20Analyst&descAlignY=58&descAlign=50" width="100%" alt="header"/>
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=2F80ED&center=true&vCenter=true&width=700&lines=Building+end-to-end+data+pipelines;SQL+%7C+Python+%7C+dbt+%7C+Power+BI+%7C+Tableau;Turning+raw+data+into+decisions)
-
-[![Email](https://img.shields.io/badge/Email-pratikdpatil3009%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratikdpatil3009@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratik-patil-7aa8b1209/)
-[![Tableau](https://img.shields.io/badge/Tableau_Public-Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/pratik.patil3536)
-
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4B0082,100:00CED1&height=150&section=header&text=Pratik%20Patil&fontSize=45&fontAlignY=45&animation=fadeIn&fontColor=ffffff" width="100%" />
+  <p><b>Data Engineer | Data Analyst</b></p>
+  
+  <a href="mailto:pratikdpdpatil3009@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/pratik-patil-7aa8b1209/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Dashboards-FF8C00?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Dashboards"></a>
 </div>
 
----
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&text=About%20Me&fontSize=20&fontColor=ffffff&fontAlignY=60" width="100%" alt="About"/>
+<!-- ABOUT ME -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=35&section=header&text=About%20Me&fontSize=20&fontAlignY=65" width="100%" />
+</div>
 
-I'm a data engineer and analyst in the making, currently pursuing my MCA at DY Patil Vidyapeeth, Pune. My interest in data didn't start with a grand plan — it started with a simple frustration: seeing numbers that didn't add up and wanting to know why. That curiosity is what pulled me toward data engineering and analytics, and it's stuck with me since.
+I'm a data engineer and analyst in the making, currently pursuing my MCA at DY Patil Vidyapeeth, Pune. My interest in data didn't start with a grand plan—it started with a simple frustration: seeing numbers that didn't add up and wanting to know why. That curiosity pulled me toward data engineering and analytics, and it's stuck with me since.
 
 What I enjoy most is owning the pipeline end to end. I like designing a warehouse that scales instead of one that just works today. I like writing transformations that hold up under close review, and testing them so nothing quietly breaks downstream.
 
----
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&text=Experience&fontSize=20&fontColor=ffffff&fontAlignY=60" width="100%" alt="Experience"/>
+<!-- EXPERIENCE -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF0080,100:00CED1&height=35&section=header&text=Experience&fontSize=20&fontAlignY=65" width="100%" />
+</div>
 
-- 💼 **Data Engineer Internship in Mumbai**, Yuva Intern. Oct 2026 - Dec 2026
-- 💼 **Data Analytics Intern**, Nexvia Technologies. Oct 2026 - Nov 2026.
-- 💼 **Data Science & Machine Learning Intern**, YBI Foundation. Sep 2023 - Nov 2023.
+*   💼 **Data Engineer Internship** | Yuva Intern | Oct 2023 - Dec 2023
+*   💼 **Data Analytics Intern** | Nexvia Technologies | Oct 2023 - Nov 2023
+*   💼 **Data Science & Machine Learning Intern** | YBI Foundation | Sep 2023 - Nov 2023
 
----
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&text=Tech%20Stack&fontSize=20&fontColor=ffffff&fontAlignY=60" width="100%" alt="Tech stack"/>
+<!-- TECH STACK -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF8C00,100:FF0080&height=35&section=header&text=Tech%20Stack&fontSize=20&fontAlignY=65" width="100%" />
+  <br><br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,mysql,postgres,aws,gcp,git,github,docker,html,vscode&theme=dark&perline=10" />
+  </a>
+</div>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,sql,postgres,mysql,pandas,numpy,pyspark,spark,airflow,dbt,databricks,azure,gcp,aws,powerbi,excel,git,github&theme=dark" alt="Tech stack icons"/>
-</p>
+<br>
 
----
+<!-- FEATURED PROJECTS -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF0080,100:00CED1&height=35&section=header&text=Featured%20Projects&fontSize=20&fontAlignY=65" width="100%" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&text=Featured%20Projects&fontSize=20&fontColor=ffffff&fontAlignY=60" width="100%" alt="Projects"/>
-
-### 🏢 Enterprise Business Intelligence Suite
+### 📊 Enterprise Business Intelligence Suite
 Multi-region warehouse on SQL Server with a star schema, DAX measures, row-level security by region, and a two-page Power BI report.
+<br>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white">
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
+<img src="https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white">
+<br><br>
+<a href="https://github.com/Pratikpatil456/DA-01-Enterprise-bi-suite"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square)
+<br><br>
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pratikpatil456/DA-01-Enterprise-bi-suite)
-
-### 🛒 Customer 360 and Marketing Attribution Platform
+### 📈 Customer 360 and Marketing Attribution Platform
 dbt models on BigQuery for customers, orders, RFM segments and campaign spend (11 of 11 data tests pass), plus a Python comparison of four attribution models and Tableau dashboards.
+<br>
+<img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white">
+<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white">
+<br><br>
+<a href="https://github.com/Pratikpatil456/DA-02-Customer-360-attribution"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="#"><img src="https://img.shields.io/badge/TABLEAU_PUBLIC-E97627?style=for-the-badge&logo=tableau&logoColor=white"></a>
 
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+<br><br>
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pratikpatil456/DA-02-Customer-360-attribution) [![Tableau Public](https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/pratik.patil3536)
-
-#### 🏨 Hotel Batch Pipeline
+### 🏨 Hotel Batch Pipeline
 An incremental, monitored ETL pipeline for a hotel booking data warehouse.
 <br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white">
+<img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white">
 <br><br>
-<a href="https://github.com/Pratikpatil456/hotel-batch-pipeline">
-  <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository">
-</a>
+<a href="https://github.com/Pratikpatil456/hotel-batch-pipeline"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 
-### 🛍️ Shopsphere
+<br><br>
+
+### 🛒 Shopsphere
 Web-based e-commerce platform with authentication, cart and order placement.
+<br>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<br><br>
+<a href="https://github.com/Pratikpatil456/shopsphere"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+<br><br>
 
----
+<!-- CERTIFICATIONS -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00CED1,100:8A2BE2&height=35&section=header&text=Certifications&fontSize=20&fontAlignY=65" width="100%" />
+  <br><br>
+  
+  | Certification | Issuer | Date |
+  | :--- | :--- | :--- |
+  | **Google Analytics Certification** | Google | Oct 2026 |
+  | **Data Engineer Certification Program** | Analyx Academy | Mar 2026 |
+  | **IBM Data Science** | IBM | Sep 2025 |
+  | **AWS Cloud Practitioner Essentials** | AWS | May 2025 |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&text=Certifications&fontSize=20&fontColor=ffffff&fontAlignY=60" width="100%" alt="Certifications"/>
+</div>
 
-| Certification | Issuer | Date |
-|---|---|---|
-| Google Analytics Certification | Google | Oct 2026 |
-| Data Engineer Certification Program | Analyx Academy | Mar 2026 |
-| IBM Data Science | IBM | Sep 2025 |
-| AWS Cloud Practitioner Essentials | AWS | May 2025 |
+<br>
 
----
+<!-- EDUCATION -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF8C00,100:FF0080&height=35&section=header&text=Education&fontSize=20&fontAlignY=65" width="100%" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&text=Education&fontSize=20&fontColor=ffffff&fontAlignY=60" width="100%" alt="Education"/>
+*   🎓 **MCA** | DY Patil Vidyapeeth, Pune (2025 - 2027)
+*   🎓 **BCA** | Sandip University, Nashik (2022 - 2025)
 
-- 🎓 **MCA**, DY Patil Vidyapeeth, Pune (2025 - 2027)
-- 🎓 **BCA**, Sandip University, Nashik (2022 - 2025)
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer&animation=fadeIn" width="100%" alt="footer"/>
+<br>
