@@ -59,9 +59,16 @@ dbt models on BigQuery for customers, orders, RFM segments and campaign spend (1
 
 ### Featured Projects
 
-*   **[hotel-batch-pipeline](https://github.com/Pratikpatil456/hotel-batch-pipeline)** 
-    *An incremental, monitored ETL pipeline for a hotel booking data warehouse using Python, SQL, and Airflow.*
-    *   **Tech:** Python | SQL | Airflow
+#### 🏨 Hotel Batch Pipeline
+An incremental, monitored ETL pipeline for a hotel booking data warehouse.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
+
+<a href="https://github.com/Pratikpatil456/hotel-batch-pipeline">
+  <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository">
+</a>
+<br><br>
 
 ### 🛍️ Shopsphere
 Web-based e-commerce platform with authentication, cart and order placement.
